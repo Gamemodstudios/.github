@@ -1,0 +1,9 @@
+{
+  "name": "Publish Schemas",
+  "description": "Publishes JSON, XML, XSD, and markup schemas to Gamemodstudios/schemas",
+  "iconName": "octicon arrow-up-right",
+  "categories": [
+    "Deployment",
+    "Continuous Integration"
+  ]
+}
